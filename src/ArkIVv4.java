@@ -70,7 +70,6 @@ public class ArkIVv4 {
         scrollPane.getViewport().setBackground(new Color(245, 245, 245));
         frame.add(scrollPane, BorderLayout.CENTER);
 
-// ====== REPLACE THIS ENTIRE SECTION ======
         JTextArea inputArea = new JTextArea(3, 30); // Start with 3 visible rows
         inputArea.setFont(new Font("Segoe UI", Font.PLAIN, 20));
         inputArea.setLineWrap(true);
@@ -130,7 +129,7 @@ public class ArkIVv4 {
                 createTask(); // Your existing task creation method
             }
         });
-// ====== END OF REPLACEMENT ======
+
 
         {
 
